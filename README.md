@@ -1,5 +1,7 @@
 # The relaxation time does not control the normal approximation of stationary additive functionals
 
+Zenodo: [doi:10.5281/zenodo.24069930](https://doi.org/10.5281/zenodo.24069930) (all versions).
+
 Companion material for the paper of the same title (Y. Shmalo, October 2026). [Read the paper](paper/main.pdf).
 
 Let X be a finite irreducible reversible Markov chain in continuous time with stationary distribution π and relaxation
